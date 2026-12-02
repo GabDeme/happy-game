@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Luckiest+Guy&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -----------------------------------------
+  Cores da interface
+----------------------------------------- */
+:root {
+  --cor-primaria: #f5f3ee;
+  --cor-secundaria: #0b0d12;
+  --cor-texto-secundario: #a9afba;
+  --cor-destaque: #c9302a;
+  --cor-destaque-foco: #fb0000;
+  --cor-destaque-secundaria: #d3d3d3;
+  --cor-branco: #fff;
+  --cor-preto: #000;
+  --cor-superficie: color-mix(in srgb, var(--cor-primaria) 12%, transparent);
+  --cor-superficie-branca: color-mix(in srgb, var(--cor-branco) 12%, transparent);
+  --cor-borda-superficie: color-mix(in srgb, var(--cor-primaria) 18%, transparent);
+  --cor-borda-branca-10: color-mix(in srgb, var(--cor-branco) 10%, transparent);
+  --cor-borda-branca-20: color-mix(in srgb, var(--cor-branco) 20%, transparent);
+  --cor-borda-branca-30: color-mix(in srgb, var(--cor-branco) 30%, transparent);
+  --cor-texto-branco-50: color-mix(in srgb, var(--cor-branco) 50%, transparent);
+  --cor-menu-movel: color-mix(in srgb, var(--cor-secundaria) 95%, transparent);
+  --cor-sombra-hero: color-mix(in srgb, var(--cor-preto) 60%, transparent);
+  --cor-sombra-destaque: color-mix(in srgb, var(--cor-preto) 50%, transparent);
+  --cor-sombra-detalhe: color-mix(in srgb, var(--cor-preto) 42%, transparent);
+  --cor-sombra-modal: color-mix(in srgb, var(--cor-preto) 80%, transparent);
+  --cor-sombra-texto-jogo: 0 3px 8px color-mix(in srgb, var(--cor-preto) 90%, transparent);
+  --cor-modal: #27272d;
+  --cor-status-lancado: #198754;
+  --cor-status-desenvolvimento: #ffc107;
+  --cor-catalogo-lancado: #97c459;
+  --cor-catalogo-desenvolvimento: #fac775;
+  --cor-validacao-erro: #ef4444;
+  --cor-validacao-texto: #fca5a5;
+  --cor-validacao-sucesso: var(--cor-status-lancado);
+}
+
+/* -----------------------------------------
+  Body
+----------------------------------------- */
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    @apply bg-space text-ink antialiased;
+    font-family: "Fredoka", sans-serif;
+    line-height: 1.5;
+  }
+  h1 {
+    color: var(--cor-primaria);
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+  }
+  h2,
+  h3 {
+    color: var(--cor-primaria);
+    font-family: "Fredoka", sans-serif;
+    font-weight: 500;
+  }
+  p {
+    color: var(--cor-texto-secundario);
+  }
+  a {
+    @apply transition-colors;
+  }
+}
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 md:px-8;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full border-2 border-transparent bg-comet px-4 py-2 text-ink hover:bg-cometFocus;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-full border-2 border-comet bg-ink px-4 py-2 text-comet hover:border-cometFocus hover:bg-cometSecondary;
+  }
+  .section-title {
+    @apply text-3xl leading-tight md:text-5xl;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 400;
+  }
+}
+
+/* -----------------------------------------
+  Fundos com imagem
+----------------------------------------- */
+.comet-background {
+  background-image: linear-gradient(var(--cor-sombra-hero), var(--cor-sombra-hero)), url("/images/backgrounds/comet-background.jpg");
+}
+
+/* -----------------------------------------
+  Aparência original da Fase 3
+----------------------------------------- */
+header nav a:hover {
+  color: var(--cor-texto-secundario);
+}
+footer {
+  min-height: 200px;
+  border-top: 4px solid var(--cor-borda-superficie);
+  background: var(--cor-secundaria);
+}
+.section-title {
+  line-height: 1;
+}

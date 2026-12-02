@@ -4,7 +4,7 @@ Projeto acadêmico da FIAP: website sobre uma desenvolvedora fictícia de jogos.
 
 ## Status
 
-Projeto atualizado para a Fase 3, com Bootstrap 5, JavaScript modular, páginas individuais de jogos e experiência demonstrativa de compra e download.
+Projeto atualizado para a Fase 3 com Next.js (App Router), Tailwind CSS, componentes React reutilizáveis e páginas individuais de jogos.
 
 ## Estrutura de pastas
 
@@ -45,12 +45,10 @@ happy-game/
 
 ## Tecnologias
 
-- HTML5
-- CSS3
-- Bootstrap 5.3.3
+- Next.js 14
+- React 18
+- Tailwind CSS
 - JavaScript
-
-O Bootstrap é carregado por CDN nas páginas HTML. O CSS próprio do projeto foi mantido para preservar a identidade visual existente.
 
 ## Funcionalidades técnicas
 
@@ -79,12 +77,15 @@ O Bootstrap é carregado por CDN nas páginas HTML. O CSS próprio do projeto fo
 
 ## Como visualizar
 
-Abra o arquivo `html/index.html` em um navegador.
+```bash
+npm install
+npm run dev
+```
 
-Como o Bootstrap é carregado por CDN, é necessário estar conectado à internet para carregar os arquivos do Bootstrap. As imagens, páginas e estilos próprios permanecem no projeto local.
+Depois, acesse `http://localhost:3000`.
 
 ## JavaScript
 
-O JavaScript é dividido entre `global.js` e os módulos específicos de cada página. A validação do formulário de contato fica no fluxo da página `contact.js`, enquanto o catálogo e os detalhes dos jogos possuem seus próprios pontos de entrada.
+Os dados e regras do catálogo ficam em `lib/games.js`; `Navbar`, `Footer` e `GameCard` são componentes reutilizáveis. O formulário mantém a validação e o feedback visual, enquanto o catálogo preserva a ordenação por avaliação e os detalhes mantêm o preço promocional e o fluxo demonstrativo de compra.
 
 
