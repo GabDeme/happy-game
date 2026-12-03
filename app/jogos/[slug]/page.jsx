@@ -1,6 +1,10 @@
 "use client";
 
+<<<<<<< Updated upstream
 import { useEffect, useRef, useState } from "react";
+=======
+import { useEffect, useState } from "react";
+>>>>>>> Stashed changes
 import GameDetailsHero from "../../../components/jogos/GameDetailsHero";
 import GameDetailsGrid from "../../../components/jogos/GameDetailsGrid";
 import OtherGamesSection from "../../../components/jogos/OtherGamesSection";
@@ -18,20 +22,29 @@ const formatPrice = (value) =>
 export default function GameDetails({ params }) {
   const { jogos, carregando, erro } = useJogos();
   const [confirming, setConfirming] = useState(false);
+<<<<<<< Updated upstream
   const confirmButtonRef = useRef(null);
   const cancelButtonRef = useRef(null);
+=======
+>>>>>>> Stashed changes
   const game = jogos.find((item) => item.slug === params.slug);
 
   useEffect(() => {
     if (!confirming) return;
+<<<<<<< Updated upstream
     cancelButtonRef.current?.focus();
+=======
+>>>>>>> Stashed changes
     function closeOnEscape(event) {
       if (event.key === "Escape") setConfirming(false);
     }
     document.addEventListener("keydown", closeOnEscape);
     return () => {
       document.removeEventListener("keydown", closeOnEscape);
+<<<<<<< Updated upstream
       confirmButtonRef.current?.focus();
+=======
+>>>>>>> Stashed changes
     };
   }, [confirming]);
 
@@ -76,8 +89,13 @@ export default function GameDetails({ params }) {
   const classificationSummary =
     game.classification?.texto?.split(" — ")[1] || game.classification?.texto;
 
+<<<<<<< Updated upstream
   return
   <>
+=======
+  return (
+    <>
+>>>>>>> Stashed changes
     {/* -----------------------------------------
       Hero do jogo
     ----------------------------------------- */}
@@ -95,7 +113,10 @@ export default function GameDetails({ params }) {
       regularPrice={regularPrice}
       finalPrice={finalPrice}
       formatPrice={formatPrice}
+<<<<<<< Updated upstream
       confirmButtonRef={confirmButtonRef}
+=======
+>>>>>>> Stashed changes
       onConfirm={() => setConfirming(true)}
     />
 
@@ -112,9 +133,17 @@ export default function GameDetails({ params }) {
         game={game}
         finalPrice={finalPrice}
         formatPrice={formatPrice}
+<<<<<<< Updated upstream
         cancelButtonRef={cancelButtonRef}
         onClose={() => setConfirming(false)}
       />
     )}
   </>
+=======
+        onClose={() => setConfirming(false)}
+      />
+    )}
+    </>
+  );
+>>>>>>> Stashed changes
 }

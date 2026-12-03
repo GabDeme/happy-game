@@ -2,8 +2,13 @@ import AcknowledgmentHero from "../../components/agradecimento/AcknowledgmentHer
 import AcknowledgmentSection from "../../components/agradecimento/AcknowledgmentSection";
 
 export default function Agradecimento() {
+<<<<<<< Updated upstream
   return
   <>
+=======
+  return (
+    <>
+>>>>>>> Stashed changes
     {/* -----------------------------------------
       Hero
     ----------------------------------------- */}
@@ -13,5 +18,10 @@ export default function Agradecimento() {
       Mensagem
     ----------------------------------------- */}
     <AcknowledgmentSection />
+<<<<<<< Updated upstream
   </>
+=======
+    </>
+  );
+>>>>>>> Stashed changes
 }

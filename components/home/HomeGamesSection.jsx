@@ -1,4 +1,8 @@
+<<<<<<< Updated upstream
 import GameCardGrid from "./GameCardGrid";
+=======
+import GameCardGrid from "../shared/GameCardGrid";
+>>>>>>> Stashed changes
 import GameDetailsModal from "./GameDetailsModal";
 
 export default function HomeGamesSection({
@@ -6,7 +10,10 @@ export default function HomeGamesSection({
   loading,
   error,
   selectedGame,
+<<<<<<< Updated upstream
   closeButtonRef,
+=======
+>>>>>>> Stashed changes
   onOpen,
   onClose,
 }) {
@@ -22,11 +29,15 @@ export default function HomeGamesSection({
         {!loading && !error && <GameCardGrid games={games} onOpen={onOpen} />}
       </section>
       {selectedGame && (
+<<<<<<< Updated upstream
         <GameDetailsModal
           game={selectedGame}
           closeButtonRef={closeButtonRef}
           onClose={onClose}
         />
+=======
+        <GameDetailsModal game={selectedGame} onClose={onClose} />
+>>>>>>> Stashed changes
       )}
     </>
   );

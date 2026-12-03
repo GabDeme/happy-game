@@ -2,8 +2,13 @@ import FeedbackHero from "../../components/feedback/FeedbackHero";
 import FeedbackSection from "../../components/feedback/FeedbackSection";
 
 export default function Feedback() {
+<<<<<<< Updated upstream
   return
   <>
+=======
+  return (
+    <>
+>>>>>>> Stashed changes
     {/* -----------------------------------------
       Hero
     ----------------------------------------- */}
@@ -13,5 +18,10 @@ export default function Feedback() {
       Mensagem
     ----------------------------------------- */}
     <FeedbackSection />
+<<<<<<< Updated upstream
   </>
+=======
+    </>
+  );
+>>>>>>> Stashed changes
 }

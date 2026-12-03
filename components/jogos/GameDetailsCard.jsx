@@ -1,4 +1,8 @@
 import Button from "../shared/Button";
+<<<<<<< Updated upstream
+=======
+import GameDescription from "../shared/GameDescription";
+>>>>>>> Stashed changes
 
 export default function GameDetailsCard({
   game,
@@ -9,7 +13,10 @@ export default function GameDetailsCard({
   regularPrice,
   finalPrice,
   formatPrice,
+<<<<<<< Updated upstream
   confirmButtonRef,
+=======
+>>>>>>> Stashed changes
   onConfirm,
 }) {
   return (
@@ -32,6 +39,7 @@ export default function GameDetailsCard({
         <span>{classificationSummary}</span>
       </div>
       <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(300px,400px)]">
+<<<<<<< Updated upstream
         <div>
           <h2 className="mb-4 text-[28px] leading-tight">{game.subtitle}</h2>
           <div className="space-y-5">
@@ -53,6 +61,9 @@ export default function GameDetailsCard({
           </ul>
           <small className="mt-5 block">{game.observation}</small>
         </div>
+=======
+        <GameDescription game={game} />
+>>>>>>> Stashed changes
         <div>
           <img
             src={game.image}
@@ -75,11 +86,15 @@ export default function GameDetailsCard({
               Perguntar sobre o jogo
             </Button>
             {released ? (
+<<<<<<< Updated upstream
               <Button
                 ref={confirmButtonRef}
                 variant="primary"
                 onClick={onConfirm}
               >
+=======
+              <Button variant="primary" onClick={onConfirm}>
+>>>>>>> Stashed changes
                 Comprar
               </Button>
             ) : (

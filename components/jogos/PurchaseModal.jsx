@@ -4,7 +4,10 @@ export default function PurchaseModal({
   game,
   finalPrice,
   formatPrice,
+<<<<<<< Updated upstream
   cancelButtonRef,
+=======
+>>>>>>> Stashed changes
   onClose,
 }) {
   return (
@@ -41,7 +44,11 @@ export default function PurchaseModal({
           compra é demonstrativa.
         </p>
         <div className="flex flex-wrap justify-end gap-3">
+<<<<<<< Updated upstream
           <Button ref={cancelButtonRef} variant="secondary" onClick={onClose}>
+=======
+          <Button autoFocus variant="secondary" onClick={onClose}>
+>>>>>>> Stashed changes
             Não
           </Button>
           <Button href={`/agradecimento?id=${game.slug}`} variant="primary">

@@ -1,4 +1,8 @@
+<<<<<<< Updated upstream
 import GameCard from "../home/GameCard";
+=======
+import GameCard from "../shared/GameCard";
+>>>>>>> Stashed changes
 
 export default function OtherGamesSection({ games }) {
   return (

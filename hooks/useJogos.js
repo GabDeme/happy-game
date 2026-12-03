@@ -9,6 +9,7 @@ export function useJogos() {
   const [erro, setErro] = useState(null);
 
   useEffect(() => {
+<<<<<<< Updated upstream
     // Cancela a requisição se o componente sair da tela.
     const controller = new AbortController();
 
@@ -17,6 +18,11 @@ export function useJogos() {
         const resposta = await fetch("/data/jogos.json", {
           signal: controller.signal,
         });
+=======
+    async function buscarJogos() {
+      try {
+        const resposta = await fetch("/data/jogos.json");
+>>>>>>> Stashed changes
 
         if (!resposta.ok) {
           throw new Error(`Erro HTTP ${resposta.status}`);
@@ -43,7 +49,10 @@ export function useJogos() {
           })),
         );
       } catch (e) {
+<<<<<<< Updated upstream
         if (e.name === "AbortError") return;
+=======
+>>>>>>> Stashed changes
         setErro("Não foi possível carregar os jogos.");
       }
 
@@ -52,7 +61,10 @@ export function useJogos() {
 
     buscarJogos();
 
+<<<<<<< Updated upstream
     return () => controller.abort();
+=======
+>>>>>>> Stashed changes
   }, []);
 
   return { jogos, carregando, erro };

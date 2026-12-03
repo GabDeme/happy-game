@@ -1,6 +1,12 @@
 import Button from "../shared/Button";
+<<<<<<< Updated upstream
 
 export default function GameDetailsModal({ game, closeButtonRef, onClose }) {
+=======
+import GameDescription from "../shared/GameDescription";
+
+export default function GameDetailsModal({ game, onClose }) {
+>>>>>>> Stashed changes
   return (
     <div
       className="fixed inset-0 z-[1100] flex items-center justify-center bg-modalOverlay p-4 backdrop-blur-sm"
@@ -27,18 +33,28 @@ export default function GameDetailsModal({ game, closeButtonRef, onClose }) {
             </span>
           </div>
           <Button
+<<<<<<< Updated upstream
             ref={closeButtonRef}
+=======
+>>>>>>> Stashed changes
             variant="ghost"
             aria-label="Fechar detalhes"
             className="text-2xl"
             onClick={onClose}
+<<<<<<< Updated upstream
+=======
+            autoFocus
+>>>>>>> Stashed changes
           >
             ×
           </Button>
         </div>
+<<<<<<< Updated upstream
         <h2 id="home-game-title" className="sr-only">
           {game.name}
         </h2>
+=======
+>>>>>>> Stashed changes
         <div className="my-5 flex items-center justify-center gap-3 rounded-[20px] bg-space p-5">
           <img
             src={game.classification?.icone?.replace("/imagens/", "/images/")}
@@ -47,6 +63,7 @@ export default function GameDetailsModal({ game, closeButtonRef, onClose }) {
           />
           <span>{game.classification?.texto}</span>
         </div>
+<<<<<<< Updated upstream
         <h3 className="mb-3 text-2xl">{game.subtitle}</h3>
         <div className="space-y-4">
           {game.description.map((paragraph) => (
@@ -66,6 +83,9 @@ export default function GameDetailsModal({ game, closeButtonRef, onClose }) {
           </li>
         </ul>
         <small className="mt-4 block text-muted">{game.observation}</small>
+=======
+        <GameDescription game={game} titleId="home-game-title" />
+>>>>>>> Stashed changes
         <div className="mt-6 flex flex-wrap justify-end gap-3">
           <Button variant="secondary" onClick={onClose}>
             Fechar

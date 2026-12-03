@@ -1,5 +1,11 @@
+<<<<<<< Updated upstream
 import Button from "../shared/Button";
 import Breadcrumb from "../shared/Breadcrumb";
+=======
+import Breadcrumb from "../shared/Breadcrumb";
+import StudioIntro from "./StudioIntro";
+import StudioVision from "./StudioVision";
+>>>>>>> Stashed changes
 
 export default function StudioIntroSection() {
   return (
@@ -8,6 +14,7 @@ export default function StudioIntroSection() {
         className="mb-5 text-muted"
         items={[{ label: "Início", href: "/" }]}
       />
+<<<<<<< Updated upstream
       <div className="mx-auto flex max-w-[905px] flex-col items-center gap-5 pb-8 md:flex-row md:gap-[80px]">
         <div className="order-2 w-full text-center md:order-1 md:w-[450px] md:shrink-0">
           <h2 className="mb-5 text-[28px] leading-none">
@@ -62,6 +69,10 @@ export default function StudioIntroSection() {
           </p>
         </div>
       </div>
+=======
+      <StudioIntro />
+      <StudioVision />
+>>>>>>> Stashed changes
     </section>
   );
 }

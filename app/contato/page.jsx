@@ -2,6 +2,7 @@ import ContactHero from "../../components/contato/ContactHero";
 import ContactFormSection from "../../components/contato/ContactFormSection";
 
 export default function Contato() {
+<<<<<<< Updated upstream
   return
   <>
     {/* -----------------------------------------
@@ -14,4 +15,19 @@ export default function Contato() {
       ----------------------------------------- */}
     <ContactFormSection />
   </>
+=======
+  return (
+    <>
+      {/* -----------------------------------------
+        Hero
+      ----------------------------------------- */}
+      <ContactHero />
+
+      {/* -----------------------------------------
+        Formulário
+      ----------------------------------------- */}
+      <ContactFormSection />
+    </>
+  );
+>>>>>>> Stashed changes
 }
